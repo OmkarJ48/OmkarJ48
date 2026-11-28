@@ -8,7 +8,7 @@
 
 ### 🙋‍♂️ *About Me*
 
-Hi, I'm Omkar, a control system engineer 🔧 who started in electronics in Pune, came to Kingston for an MSc in Mechatronics, and is now starting as a **Control System Engineer at B.E.G. UK**, working on lighting controls 💡
+Hi, I'm Omkar, a **Control System Engineer at B.E.G. UK**, working on lighting controls 💡 I started in electronics in Pune and came to Kingston for an MSc in Mechatronics 🔧
 
 ⚙️ My background is control logic and commissioning: **CODESYS** state machines in Structured Text, **Python** Modbus gateways, and panel wiring with 24 V relay logic.
 
