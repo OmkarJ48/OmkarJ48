@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>From sensor to system: a detector, a DALI-2 bus, luminaires and a BMS, with the path from Pune to Kingston to B.E.G. UK</title>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="0%" r="90%">
+      <stop offset="0%" stop-color="#F5A623" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F5A623" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8FA3BA"/>
+    </marker>
+  </defs>
+
+  <rect width="1100" height="520" rx="24" fill="#0F1B2D"/>
+
+  <!-- Title -->
+  <text x="550" y="70" text-anchor="middle" font-size="40" font-weight="700" letter-spacing="6" fill="#F5A623">FROM SENSOR TO SYSTEM</text>
+  <text x="550" y="108" text-anchor="middle" font-size="20" fill="#C9D4E0">Mechatronics  →  Lighting controls</text>
+
+  <!-- Ceiling line -->
+  <line x1="70" y1="170" x2="1030" y2="170" stroke="#2A3B52" stroke-width="3"/>
+
+  <!-- Detector -->
+  <g transform="translate(150 170)">
+    <path d="M-34 0 A34 34 0 0 0 34 0 Z" fill="#E8EEF5"/>
+    <circle cx="0" cy="12" r="7" fill="#E8735A"/>
+    <path d="M-60 40 A70 70 0 0 0 60 40" fill="none" stroke="#E8735A" stroke-width="3" stroke-opacity="0.9"/>
+    <path d="M-90 62 A110 110 0 0 0 90 62" fill="none" stroke="#E8735A" stroke-width="3" stroke-opacity="0.6"/>
+    <path d="M-120 84 A150 150 0 0 0 120 84" fill="none" stroke="#E8735A" stroke-width="3" stroke-opacity="0.3"/>
+    <text x="0" y="150" text-anchor="middle" font-size="18" font-weight="600" fill="#E8EEF5">Presence detector</text>
+    <text x="0" y="174" text-anchor="middle" font-size="15" fill="#8FA3BA">sees a change in heat</text>
+  </g>
+
+  <!-- DALI bus -->
+  <g stroke="#2BA39A" stroke-width="3" stroke-dasharray="10 6">
+    <line x1="190" y1="160" x2="760" y2="160"/>
+    <line x1="190" y1="150" x2="760" y2="150"/>
+  </g>
+  <text x="300" y="140" text-anchor="middle" font-size="15" fill="#2BA39A" font-weight="600">DA+ / DA−  ·  DALI-2</text>
+
+  <!-- Luminaires -->
+  <g>
+    <rect x="390" y="172" width="90" height="14" rx="4" fill="#F5A623"/>
+    <rect x="510" y="172" width="90" height="14" rx="4" fill="#F5A623"/>
+    <rect x="630" y="172" width="90" height="14" rx="4" fill="#E8C873"/>
+    <path d="M380 186 L490 186 L520 320 L350 320 Z" fill="url(#glow)"/>
+    <path d="M500 186 L610 186 L640 320 L470 320 Z" fill="url(#glow)"/>
+    <path d="M620 186 L730 186 L760 320 L590 320 Z" fill="url(#glow)" opacity="0.6"/>
+    <text x="555" y="320" text-anchor="middle" font-size="18" font-weight="600" fill="#E8EEF5">Luminaires dim to hold the lux level</text>
+    <text x="555" y="344" text-anchor="middle" font-size="15" fill="#8FA3BA">window row dims most</text>
+  </g>
+
+  <!-- BMS -->
+  <line x1="760" y1="155" x2="842" y2="155" stroke="#8FA3BA" stroke-width="3" marker-end="url(#arrow)"/>
+  <g transform="translate(850 110)">
+    <rect width="170" height="92" rx="12" fill="#16273F" stroke="#8FA3BA" stroke-width="2"/>
+    <text x="85" y="40" text-anchor="middle" font-size="22" font-weight="700" fill="#E8EEF5">BMS</text>
+    <text x="85" y="68" text-anchor="middle" font-size="15" fill="#8FA3BA">BACnet/IP</text>
+  </g>
+  <text x="935" y="236" text-anchor="middle" font-size="15" fill="#8FA3BA">occupancy · level · faults</text>
+
+  <!-- Journey -->
+  <g font-size="16" text-anchor="middle">
+    <rect x="80" y="410" width="260" height="62" rx="31" fill="#16273F" stroke="#2BA39A" stroke-width="2"/>
+    <text x="210" y="437" fill="#E8EEF5" font-weight="600">BEng E&amp;TC</text>
+    <text x="210" y="459" fill="#8FA3BA">University of Pune</text>
+
+    <line x1="348" y1="441" x2="412" y2="441" stroke="#8FA3BA" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="420" y="410" width="260" height="62" rx="31" fill="#16273F" stroke="#E8C873" stroke-width="2"/>
+    <text x="550" y="437" fill="#E8EEF5" font-weight="600">MSc Mechatronics</text>
+    <text x="550" y="459" fill="#8FA3BA">Kingston University</text>
+
+    <line x1="688" y1="441" x2="752" y2="441" stroke="#8FA3BA" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="760" y="410" width="260" height="62" rx="31" fill="#16273F" stroke="#F5A623" stroke-width="2"/>
+    <text x="890" y="437" fill="#E8EEF5" font-weight="600">Control Systems Engineer</text>
+    <text x="890" y="459" fill="#8FA3BA">B.E.G. UK</text>
+  </g>
+</svg>
