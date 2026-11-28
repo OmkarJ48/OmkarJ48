@@ -73,7 +73,7 @@
     <line x1="688" y1="441" x2="752" y2="441" stroke="#8FA3BA" stroke-width="3" marker-end="url(#arrow)"/>
 
     <rect x="760" y="410" width="260" height="62" rx="31" fill="#16273F" stroke="#F5A623" stroke-width="2"/>
-    <text x="890" y="437" fill="#E8EEF5" font-weight="600">Control Systems Engineer</text>
+    <text x="890" y="437" fill="#E8EEF5" font-weight="600">Control System Engineer</text>
     <text x="890" y="459" fill="#8FA3BA">B.E.G. UK</text>
   </g>
 </svg>

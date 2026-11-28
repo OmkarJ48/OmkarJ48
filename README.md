@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=56&duration=3000&pause=1500&color=2F81F7&center=true&vCenter=true&width=700&height=90&lines=Hi+There!+%F0%9F%91%8B;Control+Systems+Engineer;Sensor+%E2%86%92+DALI-2+%E2%86%92+BMS" alt="Hi There! 👋" />
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=56&duration=3000&pause=1500&color=2F81F7&center=true&vCenter=true&width=700&height=90&lines=Hi+There!+%F0%9F%91%8B;Control+System+Engineer;Sensor+%E2%86%92+DALI-2+%E2%86%92+BMS" alt="Hi There! 👋" />
 
 </div>
 
@@ -8,7 +8,7 @@
 
 ### 🙋‍♂️ *About Me*
 
-Hi, I'm Omkar, a controls engineer 🔧 who started in electronics in Pune, came to Kingston for an MSc in Mechatronics, and is now starting as a **Control Systems Engineer at B.E.G. UK**, working on lighting controls 💡
+Hi, I'm Omkar, a controls engineer 🔧 who started in electronics in Pune, came to Kingston for an MSc in Mechatronics, and is now starting as a **Control System Engineer at B.E.G. UK**, working on lighting controls 💡
 
 ⚙️ My background is control logic and commissioning: **CODESYS** state machines in Structured Text, **Python** Modbus gateways, and panel wiring with 24 V relay logic.
 
