@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
-  <title>From sensor to system: a detector, a DALI-2 bus, luminaires and a BMS, with the path from Pune to Kingston to B.E.G. UK</title>
+  <title>From sensor to system: a detector, a DALI-2 bus, luminaires and a BMS, with the path from Pune to Kingston to lighting controls</title>
   <defs>
     <radialGradient id="glow" cx="50%" cy="0%" r="90%">
       <stop offset="0%" stop-color="#F5A623" stop-opacity="0.55"/>
@@ -73,7 +73,7 @@
     <line x1="688" y1="441" x2="752" y2="441" stroke="#8FA3BA" stroke-width="3" marker-end="url(#arrow)"/>
 
     <rect x="760" y="410" width="260" height="62" rx="31" fill="#16273F" stroke="#F5A623" stroke-width="2"/>
-    <text x="890" y="437" fill="#E8EEF5" font-weight="600">Control System Engineer</text>
-    <text x="890" y="459" fill="#8FA3BA">B.E.G. UK</text>
+    <text x="890" y="437" fill="#E8EEF5" font-weight="600">Lighting Controls</text>
+    <text x="890" y="459" fill="#8FA3BA">United Kingdom</text>
   </g>
 </svg>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=56&duration=3000&pause=1500&color=2F81F7&center=true&vCenter=true&width=700&height=90&lines=Hi+There!+%F0%9F%91%8B;Control+System+Engineer;Sensor+%E2%86%92+DALI-2+%E2%86%92+BMS" alt="Hi There! 👋" />
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=56&duration=3000&pause=1500&color=2F81F7&center=true&vCenter=true&width=700&height=90&lines=Hi+There!+%F0%9F%91%8B;Mechatronics+%C2%B7+Control+Systems;Sensor+%E2%86%92+Logic+%E2%86%92+System" alt="Hi There! 👋" />
 
 </div>
 
@@ -8,7 +8,7 @@
 
 ### 🙋‍♂️ *About Me*
 
-Hi, I'm Omkar, a **Control System Engineer at B.E.G. UK**, working on lighting controls 💡 I started in electronics in Pune and came to Kingston for an MSc in Mechatronics 🔧
+Hi, I'm Omkar, a **mechatronics and control systems engineer** 🔧 I started in electronics in Pune, came to Kingston for an MSc in Mechatronics, and I'm now moving into lighting controls 💡
 
 ⚙️ My background is control logic and commissioning: **CODESYS** state machines in Structured Text, **Python** Modbus gateways, and panel wiring with 24 V relay logic.
 
@@ -26,7 +26,7 @@ Hi, I'm Omkar, a **Control System Engineer at B.E.G. UK**, working on lighting c
 
 ### ⚡ *What I'm Up To*
 
-- 💡 Learning the B.E.G. detector range and DALI-2 systems from the datasheet to the ceiling
+- 💡 Learning lighting control products and DALI-2 systems, from the datasheet to the ceiling
 - 🔌 Turning my Modbus point-mapping experience into BACnet points schedules
 - 📋 Building a project template for lighting control jobs, from brief to commissioning to handover
 - 🎓 Working towards Chartered Engineer (CEng) status with the IET
@@ -49,5 +49,5 @@ Whether you're here to browse, swap ideas or collaborate, welcome to my corner o
 ---
 
 <p align="center">
-  <img src="assets/banner.svg" alt="From sensor to system: a detector, a DALI-2 bus, luminaires and a BMS, with my path from Pune to Kingston to B.E.G. UK" width="100%" />
+  <img src="assets/banner.svg" alt="From sensor to system: a detector, a DALI-2 bus, luminaires and a BMS, with my path from Pune to Kingston to lighting controls" width="100%" />
 </p>
