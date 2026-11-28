@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=56&duration=3000&pause=1500&color=2F81F7&center=true&vCenter=true&width=700&height=90&lines=Hi+There!+%F0%9F%91%8B;Mechatronics+%C2%B7+Control+Systems;Sensor+%E2%86%92+Logic+%E2%86%92+System" alt="Hi There! 👋" />
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=44&duration=3000&pause=1500&color=2F81F7&center=true&vCenter=true&width=900&height=70&lines=Hi+There!+%F0%9F%91%8B;Mechatronics+%C2%B7+Control+Systems;Sensor+%E2%86%92+Logic+%E2%86%92+System" alt="Hi There! 👋" />
 
 </div>
 
